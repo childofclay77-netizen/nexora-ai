@@ -1,0 +1,1 @@
+export default function Home(){return <main><h1>NEXORA AI</h1><p>AI Homepage</p></main>}

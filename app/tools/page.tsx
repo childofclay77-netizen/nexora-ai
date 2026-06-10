@@ -1,0 +1,1 @@
+export default function Tools(){return <div>AI Tools Directory</div>}

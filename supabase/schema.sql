@@ -1,0 +1,1 @@
+create table tools(id bigint primary key, name text);
